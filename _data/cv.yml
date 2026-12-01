@@ -42,7 +42,7 @@ cv:
         publisher: Proceedings of the 53rd Annual International Symposium on Computer Architecture
         releaseDate: 2026
         url: https://ieeexplore.ieee.org/abstract/document/11617696/
-        summary: Published at ISCA 2026.
+        summary: "Published at ISCA 2026. **Fujian Computer Society Annual Outstanding Academic Paper Award.** Oral presentation at ChinaSys '26."
       - title: "Pulse: Fine-Grained Hierarchical Hashing Index for Disaggregated Memory"
         authors:
           - Guangyang Deng
@@ -70,6 +70,9 @@ cv:
         url: https://dl.acm.org/doi/10.1145/3712285.3759776
         summary: "**Nominated for the SC 2025 Best Student Paper Award.** # indicates equal contribution."
 
+    Talks:
+      - bullet: "Oral Presentation of *Fusa* (ISCA '26), ChinaSys '26, Nov. 2026"
+
     Projects:
       - name: Apache Pulsar - Optimizing Negative Acknowledgement Memory Usage
         summary: Redesigned the NegativeAcksTracker in the Apache Pulsar C++ and Go clients to reduce memory overhead and improve redelivery behavior under high-throughput workloads.
@@ -80,6 +83,13 @@ cv:
         end_date: 2025
 
     Awards:
+      - title: Annual Outstanding Academic Paper Award
+        date: 2026-11
+        awarder: Fujian Computer Society
+        summary: Awarded for the ISCA '26 paper *Fusa*.
+      - title: National Scholarship for Graduate Students
+        date: 2026-10
+        awarder: Ministry of Education, China
       - title: National Scholarships
         date: 2022
         awarder: Ministry of Education, China

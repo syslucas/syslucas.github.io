@@ -139,6 +139,16 @@ latest_posts:
     </div>
     <div class="achievement-grid">
       <article class="achievement-card reveal-on-scroll">
+        <h4>Annual Outstanding Academic Paper Award</h4>
+        <p>Fujian Computer Society</p>
+        <span>2026</span>
+      </article>
+      <article class="achievement-card reveal-on-scroll">
+        <h4>National Scholarship for Graduate Students</h4>
+        <p>Ministry of Education, China</p>
+        <span>2026</span>
+      </article>
+      <article class="achievement-card reveal-on-scroll">
         <h4>National Scholarships</h4>
         <p>Ministry of Education, China</p>
         <span>2022</span>
